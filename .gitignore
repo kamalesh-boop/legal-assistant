@@ -1,0 +1,25 @@
+# Root .gitignore for AI Legal project
+
+# General
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Backend
+backend/__pycache__/
+backend/venv/
+backend/.venv/
+backend/.env
+backend/database/
+backend/models/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
